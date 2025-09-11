@@ -3,22 +3,10 @@
     "builds": [
         {
             "src": "main.py",
-            "use": "@vercel/python",
-            "config": {
-                "runtime": "python3.9",
-                "maxLambdaSize": "15mb"
-            }
+            "use": "@vercel/python"
         }
     ],
     "routes": [
-        {
-            "src": "/static/(.*)",
-            "dest": "/static/$1"
-        },
-        {
-            "src": "/uploads/(.*)",
-            "dest": "/uploads/$1"
-        },
         {
             "src": "/(.*)",
             "dest": "main.py"
