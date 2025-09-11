@@ -1,5 +1,5 @@
 flask==2.0.1
-tensorflow-lite==2.15.0
+tensorflow==2.15.0
 numpy==1.21.0
 Werkzeug==2.0.1
 joblib==1.1.0
