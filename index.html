@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Parkinson's Disease Analysis &amp; Prediction</title>
+
+    <link href="static/css/styles-merged.css" rel="stylesheet">
+    <link href="static/css/style.min.css" rel="stylesheet">
+    <link href="static/fonts/icomoon/style.css" rel="stylesheet">
+    <link href="static/css/predictor.css" rel="stylesheet">
+    <link href="static/css/back-to-top.css" rel="stylesheet">
+</head>
+
+<body>
+    <script src="//d3js.org/d3.v3.min.js"></script>
+    <script src="static/js/back-to-top.js"></script>
+
+    <!-- Fixed navbar -->
+    <nav class="navbar navbar-default probootstrap-navbar">
+        <div class="container">
+            <div class="navbar-header">
+                <button aria-controls="navbar" aria-expanded="false" class="navbar-toggle collapsed"
+                    data-target="#navbar-collapse" data-toggle="collapse" type="button">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="/">Parkinson's Disease Analysis &amp; Prediction</a>
+            </div>
+
+            <div class="navbar-collapse collapse" id="navbar-collapse">
+                <ul class="nav navbar-nav navbar-right">
+                    <li class="active"><a data-nav-section="home" href="#home">Home</a></li>
+                    <li><a data-nav-section="features" href="#features">Features</a></li>
+                    <li><a data-nav-section="predict" href="#predict">Predict</a></li>
+                    <li><a data-nav-section="analysis" href="#analysis">Analysis</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="probootstrap-hero probootstrap-slant" data-section="home" data-stellar-background-ratio="0.5"
+        id="home" style="background-image: url('static/img/main_back.jpg')">
+        <div class="container">
+            <div class="row intro-text">
+                <div class="col-md-8 col-md-offset-2 text-center">
+                    <h1 class="probootstrap-heading probootstrap-animate" style="color:#E0F7FA">
+                        Predict your chance of having Parkinson's disease</h1>
+                    <div class="probootstrap-subheading center">
+                        <p class="probootstrap-animate">
+                            <a class="btn btn-primary" href="#predict" role="button">Check Now</a>
+                            <a class="btn btn-default smoothscroll" href="#analysis" role="button">See Analysis</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rest of your HTML content with updated paths -->
+    <!-- Note: All {{ url_for('static', ... }} have been replaced with direct paths -->
+
+    <script src="static/js/scripts.min.js"></script>
+    <script src="static/js/custom.js"></script>
+</body>
+
+</html>
