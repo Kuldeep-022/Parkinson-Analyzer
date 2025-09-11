@@ -91,4 +91,4 @@ def serve_uploaded_image(filename):
     return send_from_directory(uploads_folder, filename)
 
 if __name__ == '__main__':
-  app.run(host='0.0.0.0', port=80,debug=True)
+    app.run()
